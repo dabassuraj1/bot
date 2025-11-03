@@ -45,7 +45,7 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration ---
-TOKEN = '8214739360:AAEpaY4Po5s89wlnJbS2o-gL_c6gCc8GU3U' # Replace with your actual token
+TOKEN = '8477463749:AAE3t_S6YgpdrF763tfHXK2Fr2ncZdW3FFI' # Replace with your actual token
 OWNER_ID = 7922285746 # Replace with your Owner ID
 ADMIN_ID = 7922285746 # Replace with your Admin ID (can be same as Owner)
 YOUR_USERNAME = '@ShadowNestAPI' # Replace with your Telegram username (without the @)
